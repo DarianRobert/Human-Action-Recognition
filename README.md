@@ -2,7 +2,7 @@
 
 **[Open in Colab](https://colab.research.google.com/github/DarianRobert/Human-Action-Recognition/blob/master/COMP703_Project.ipynb)** · **[Read the report](<COMP703 Project.pdf>)**
 
-This repository contains the code and resources for a Machine Learning sequence modelling project, developed as an investigation into Video Action Recognition (VAR). The primary goal is to allow computational systems to automatically detect, label, and analyse human activities directly from raw, sequential video streams. 
+Our team compared sequence models for recognising six human actions in KTH video clips. We used MobileNetV2 features and separated the clips by subject to reduce data leakage.
 
 For comprehensive details on the dataset splitting, experimental rigour, and architectural comparisons, please refer to the [COMP703 Project.pdf](<COMP703 Project.pdf>) document.
 
